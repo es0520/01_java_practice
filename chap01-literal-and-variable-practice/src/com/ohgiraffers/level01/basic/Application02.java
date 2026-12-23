@@ -1,7 +1,6 @@
 package com.ohgiraffers.level01.basic;
 
 public class Application02 {
-
     public static void main(String[] args) {
 
         /* Application02
@@ -14,16 +13,13 @@ public class Application02 {
          * 둘레 : 97.8
          *  */
 
-         double weight = 12.5;
-         double height = 36.4;
+        double width = 12.5;
+        double height = 36.4;
 
-         double area = weight * height;
-         double round = (weight + height) * 2;
+        double area = width * height;
+        double perimeter = (width + height) * 2;
 
-        System.out.println("면적 : " + area);
-        System.out.println("둘레 : " + round);
-
-
+        System.out.println("면적: " + area);
+        System.out.println("둘레: " + perimeter);
     }
-
 }

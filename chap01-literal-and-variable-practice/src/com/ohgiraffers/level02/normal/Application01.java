@@ -1,21 +1,25 @@
-package com.ohgiraffers.level02.normal;
+package com.ohgiraffers.level01.basic;
 
-public class Application01 {
-
+public class Application02 {
     public static void main(String[] args) {
 
-        /* Application01
-         * 문자형 변수를 하나 선언 후 'a'를 대입한 후
-         * 출력은 문자 'a'가 가지는 유니코드값을 출력하도록 하세요
+        /* Application02
+         * 사각형의 넓이와 둘레를 구하는 문제이다.
+         * 너비 12.5 높이 36.4를 변수에 저장하고
+         * 각 넓이와 둘레를 계산해 변수에 담고 아래와 같이 출력되도록 하시오
          *
          * -- 출력 예시 --
-         * 문자 a의 unicode : 97
-         * */
+         * 면적 : 455.0
+         * 둘레 : 97.8
+         *  */
 
-        char text = 'a';
+        double width = 12.5;
+        double height = 36.4;
 
-        System.out.println("문자 " + text + "의 unicode : " + (int)text);
+        double area = width * height;
+        double perimeter = (width + height) * 2;
 
+        System.out.println("면적: " + area);
+        System.out.println("둘레: " + perimeter);
     }
-
 }

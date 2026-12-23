@@ -1,28 +1,25 @@
-package com.ohgiraffers.level02.normal;
+package com.ohgiraffers.level01.basic;
 
 public class Application02 {
-
     public static void main(String[] args) {
 
         /* Application02
-         * 국어점수 80.5점, 수학점수 50.6점, 영어점수 70.8점을 실수 형태로 저장한 뒤
-         * 총점과 평균을 정수 형태로 출력하세요
+         * 사각형의 넓이와 둘레를 구하는 문제이다.
+         * 너비 12.5 높이 36.4를 변수에 저장하고
+         * 각 넓이와 둘레를 계산해 변수에 담고 아래와 같이 출력되도록 하시오
          *
          * -- 출력 예시 --
-         * 총점 : 201
-         * 평균 : 67
+         * 면적 : 455.0
+         * 둘레 : 97.8
          *  */
 
-        double korean = 80.5;
-        double math = 50.6;
-        double english = 70.8;
+        double width = 12.5;
+        double height = 36.4;
 
-        int sum = (int)(korean + math + english);
-        int avg = (int)(korean + math + english) / 3;
+        double area = width * height;
+        double perimeter = (width + height) * 2;
 
-        System.out.println("총점 : " + sum);
-        System.out.println("평균 : " + avg);
-
+        System.out.println("면적: " + area);
+        System.out.println("둘레: " + perimeter);
     }
-
 }

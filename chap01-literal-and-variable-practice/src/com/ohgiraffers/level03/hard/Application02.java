@@ -1,9 +1,7 @@
 package com.ohgiraffers.level03.hard;
 
 public class Application02 {
-
     public static void main(String[] args) {
-
         /* Q2. 다음 변수들을 선언하고, 형변환 시 발생하는 데이터 손실을 직접 확인하세요.
          *  단, 강제 형변환(명시적 형변환) 문법을 사용해야 합니다.
          *
@@ -24,16 +22,8 @@ public class Application02 {
         long lNum = 12345678901L;
 
         System.out.println("double 원본 : " + dNum);
-        System.out.println("int 로 강제 변환 : " + (int) dNum);
-
+        System.out.println("int로 강제 변환 : " + (int)dNum);
         System.out.println("long 원본 : " + lNum);
-        System.out.println("int 로 강제 변환 : " + (int) lNum);
-
-        /* 설명. 형변환 시 데이터 손실
-         *  ① double → int: 소수점 이하가 잘려나간다(반올림이 아니라 절삭).
-         *  ② long → int: int 가 표현할 수 있는 32비트보다 큰 값이라면,
-         *     상위 비트가 잘려나가 전혀 다른 값이 된다.
-         *  큰 자료형 → 작은 자료형으로 변환할 때는 항상 데이터 손실 가능성을 의식해야 한다.
-         * */
+        System.out.println("int로 강제 변환 : " + (int)lNum);
     }
 }
